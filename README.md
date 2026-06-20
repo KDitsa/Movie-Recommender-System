@@ -57,7 +57,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Once running, the app will open by default in your browser at http://localhost:8501, where you can input your data and get price predictions instantly.
+Once running, the app will open by default in your browser at http://localhost:8501, where users can select a movie and receive personalized recommendations instantly.
 
 
 ## 🧠 Core Approach
@@ -100,7 +100,7 @@ Once running, the app will open by default in your browser at http://localhost:8
     - **Lowercased** text
     - **Removed punctuation and stopwords**
     - **Tokenized** and **lemmatized** words
-- Trained a **CBOW (Continuous Bag of Words)** model using `CountVectorizer` to convert movie descriptions into feature vectors.
+- Trained a **Word2Vec** model (Continuous Bag of Words architecture) to convert movie descriptions into feature vectors.
 - Computed **average vector embeddings** for each movie's description.
 
 ---
