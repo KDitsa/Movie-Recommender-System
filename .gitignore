@@ -1,2 +1,4 @@
 utils/myapi.py
 .ipynb_checkpoints
+__pycache__
+.venv
